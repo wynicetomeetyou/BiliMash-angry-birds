@@ -2,6 +2,8 @@
 
 在 B 站首页挑选视频卡片，用折信和纸箭解开纸模型关卡。
 
+[在 B 站观看 BiliMash 展示视频](https://www.bilibili.com/video/BV1WDxk6bEVD/)
+
 ## 下载与安装
 
 在本仓库右侧 **Releases** 打开 `v1.0.0`，从 **Assets** 下载 `BiliMash-paper-launch-v1.0.0.zip`。安装 ZIP 含有扩展及运行素材，解压后即可加载。GitHub 自动生成的 `Source code (zip)` 供开发使用。
