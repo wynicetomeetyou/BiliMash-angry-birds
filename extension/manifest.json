@@ -1,0 +1,11 @@
+{
+  "manifest_version":3,"name":"BiliMash · 纸团弹射队","version":"1.0.0",
+  "description":"在 B 站首页拉动纸团，弹射到视频卡片上的纸艺堡垒。含四个练习关和首页攻防，退出即还原网页。",
+  "permissions":["storage"],
+  "icons":{"16":"icons/icon16.png","32":"icons/icon32.png","48":"icons/icon48.png","128":"icons/icon128.png"},
+  "background":{"service_worker":"background.js"},
+  "content_scripts":[{"matches":["https://www.bilibili.com/*"],"js":["content.js"],"run_at":"document_idle"}],
+  "web_accessible_resources":[{"resources":["media/*"],"matches":["https://www.bilibili.com/*"]}]
+}
+
+

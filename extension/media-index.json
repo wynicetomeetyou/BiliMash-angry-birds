@@ -1,0 +1,970 @@
+{
+  "audio": {
+    "acetate-break": "acetate-break.wav",
+    "acetate-hit": "acetate-hit.wav",
+    "board-break": "board-break.wav",
+    "board-hit": "board-hit.wav",
+    "boost": "boost.wav",
+    "confirm": "confirm.wav",
+    "fan-out": "fan-out.wav",
+    "impact": "impact.wav",
+    "ink-burst": "ink-burst.wav",
+    "lost": "lost.wav",
+    "paper-break": "paper-break.wav",
+    "paper-hit": "paper-hit.wav",
+    "paper-loop": "paper-loop.wav",
+    "release": "release.wav",
+    "select": "select.wav",
+    "stamp-clear": "stamp-clear.wav",
+    "stamp-hit": "stamp-hit.wav",
+    "stretch": "stretch.wav",
+    "win": "win.wav"
+  },
+  "sprites": {
+    "ABOUT_BIRDS_1": {
+      "file": "paper-team.png",
+      "height": 106,
+      "origin": [
+        115.0,
+        53.0
+      ],
+      "width": 230
+    },
+    "BACKGROUND_1_LAYER_1": {
+      "file": "paper-grid.png",
+      "height": 480,
+      "origin": [
+        360.0,
+        240.0
+      ],
+      "width": 720
+    },
+    "BACKGROUND_1_LAYER_2": {
+      "file": "paper-stack.png",
+      "height": 120,
+      "origin": [
+        320.0,
+        60.0
+      ],
+      "width": 640
+    },
+    "BIG_STAR_1": {
+      "file": "award-1.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIG_STAR_2": {
+      "file": "award-2.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIG_STAR_3": {
+      "file": "award-3.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_BLUE": {
+      "file": "pinwheel-still.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_BLUE_COLLISION": {
+      "file": "pinwheel-impact.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_BLUE_YELL": {
+      "file": "pinwheel-fly.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_GREY": {
+      "file": "ink-still.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_GREY_2": {
+      "file": "ink-impact.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_GREY_FLYING": {
+      "file": "ink-fly.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_RED": {
+      "file": "letter-still.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_RED_COLLISION": {
+      "file": "letter-impact.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_RED_FLYING": {
+      "file": "letter-fly.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_YELLOW": {
+      "file": "dart-still.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_YELLOW_COLLISION": {
+      "file": "dart-impact.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_YELLOW_FLYING": {
+      "file": "dart-fly.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BIRD_YELLOW_SPECIAL": {
+      "file": "dart-dash.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BLOCK_EXTRA_TNT": {
+      "file": "coral-ink-box.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BLOCK_LIGHT_1_4": {
+      "file": "acetate-4-1.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_LIGHT_1_6": {
+      "file": "acetate-6-1.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_LIGHT_2_4": {
+      "file": "acetate-4-2.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_LIGHT_2_6": {
+      "file": "acetate-6-2.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_LIGHT_3_4": {
+      "file": "acetate-4-3.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_LIGHT_3_6": {
+      "file": "acetate-6-3.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_LIGHT_4_4": {
+      "file": "acetate-4-4.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_LIGHT_4_6": {
+      "file": "acetate-6-4.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_ROCK_1_4": {
+      "file": "board-4-1.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_ROCK_1_6": {
+      "file": "board-6-1.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_ROCK_2_4": {
+      "file": "board-4-2.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_ROCK_2_6": {
+      "file": "board-6-2.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_ROCK_3_4": {
+      "file": "board-4-3.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_ROCK_3_6": {
+      "file": "board-6-3.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_ROCK_4_4": {
+      "file": "board-4-4.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_ROCK_4_6": {
+      "file": "board-6-4.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_WOOD_1_4": {
+      "file": "paper-4-1.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_WOOD_1_6": {
+      "file": "paper-6-1.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_WOOD_2_4": {
+      "file": "paper-4-2.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_WOOD_2_6": {
+      "file": "paper-6-2.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_WOOD_3_4": {
+      "file": "paper-4-3.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_WOOD_3_6": {
+      "file": "paper-6-3.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLOCK_WOOD_4_4": {
+      "file": "paper-4-4.png",
+      "height": 36,
+      "origin": [
+        67.0,
+        18.0
+      ],
+      "width": 134
+    },
+    "BLOCK_WOOD_4_6": {
+      "file": "paper-6-4.png",
+      "height": 36,
+      "origin": [
+        97.0,
+        18.0
+      ],
+      "width": 194
+    },
+    "BLUE_FEATHER_1": {
+      "file": "pinwheel-confetti-1.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "BLUE_FEATHER_2": {
+      "file": "pinwheel-confetti-2.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "BLUE_FEATHER_3": {
+      "file": "pinwheel-confetti-3.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "BUTTON_EMPTY": {
+      "file": "control-level.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_MENU": {
+      "file": "control-menu.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_NEXTLEVEL": {
+      "file": "control-next.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_RESTART": {
+      "file": "control-restart.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_RESUME": {
+      "file": "control-resume.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_SOUNDS_OFF_SMALL": {
+      "file": "control-mute.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_SOUNDS_SMALL": {
+      "file": "control-sound.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "BUTTON_X_CLOSE": {
+      "file": "control-exit.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "EXPLOSION_CLOUD_1": {
+      "file": "ink-ripple-1.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "EXPLOSION_CLOUD_2": {
+      "file": "ink-ripple-2.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "EXPLOSION_CLOUD_3": {
+      "file": "ink-ripple-3.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "EXPLOSION_CLOUD_4": {
+      "file": "ink-ripple-4.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "EXPLOSION_CLOUD_5": {
+      "file": "ink-ripple-5.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "EXPLOSION_CLOUD_6": {
+      "file": "ink-ripple-6.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "FOREGROUND_1_LAYER_1": {
+      "file": "paper-edge.png",
+      "height": 130,
+      "origin": [
+        140.0,
+        65.0
+      ],
+      "width": 280
+    },
+    "FOREGROUND_1_LAYER_2": {
+      "file": "paper-tape.png",
+      "height": 24,
+      "origin": [
+        140.0,
+        12.0
+      ],
+      "width": 280
+    },
+    "INGAME_BUTTON_PAUSE": {
+      "file": "control-pause.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "LIGHT_PARTICLE_1": {
+      "file": "acetate-chip-1.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "LIGHT_PARTICLE_2": {
+      "file": "acetate-chip-2.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "LIGHT_PARTICLE_3": {
+      "file": "acetate-chip-3.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "LIGHT_PARTICLE_4": {
+      "file": "acetate-chip-4.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "LIGHT_PARTICLE_5": {
+      "file": "acetate-chip-5.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "MENU_LOGO": {
+      "file": "paper-fold-mark.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "MENU_TUTORIALS": {
+      "file": "control-help.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_HELMET_01": {
+      "file": "sealed-1.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_HELMET_02": {
+      "file": "sealed-2.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_HELMET_03": {
+      "file": "sealed-3.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_KING_01": {
+      "file": "chief-1.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_KING_02": {
+      "file": "chief-2.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_KING_03": {
+      "file": "chief-3.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_SMALL_01": {
+      "file": "stamp-1.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_SMALL_02": {
+      "file": "stamp-2.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "PIGLETTE_SMALL_03": {
+      "file": "stamp-3.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "RED_FEATHER_1": {
+      "file": "fold-confetti-1.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "RED_FEATHER_2": {
+      "file": "fold-confetti-2.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "RED_FEATHER_3": {
+      "file": "fold-confetti-3.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "ROCK_PARTICLE_1": {
+      "file": "board-chip-1.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "ROCK_PARTICLE_2": {
+      "file": "board-chip-2.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "ROCK_PARTICLE_3": {
+      "file": "board-chip-3.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "SLING_SHOT_01_BACK": {
+      "file": "press-post-far.png",
+      "height": 200,
+      "origin": [
+        15.5,
+        100.0
+      ],
+      "width": 31
+    },
+    "SLING_SHOT_01_FRONT": {
+      "file": "press-post-near.png",
+      "height": 153,
+      "origin": [
+        23.5,
+        76.5
+      ],
+      "width": 47
+    },
+    "SMOKE_CLOUD_1": {
+      "file": "paper-ripple-1.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "SMOKE_CLOUD_2": {
+      "file": "paper-ripple-2.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "SMOKE_CLOUD_3": {
+      "file": "paper-ripple-3.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "SMOKE_CLOUD_4": {
+      "file": "paper-ripple-4.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "SMOKE_CLOUD_5": {
+      "file": "paper-ripple-5.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "SMOKE_CLOUD_6": {
+      "file": "paper-ripple-6.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "TRAIL_WHITE_1": {
+      "file": "trajectory-1.png",
+      "height": 32,
+      "origin": [
+        16.0,
+        16.0
+      ],
+      "width": 32
+    },
+    "TRAIL_WHITE_2": {
+      "file": "trajectory-2.png",
+      "height": 32,
+      "origin": [
+        16.0,
+        16.0
+      ],
+      "width": 32
+    },
+    "UI_SCORE_BOX_GREY": {
+      "file": "score-tag.png",
+      "height": 90,
+      "origin": [
+        131.0,
+        45.0
+      ],
+      "width": 262
+    },
+    "UI_SCORE_STAR_GREY": {
+      "file": "badge-dim.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "UI_SCORE_STAR_YELLOW": {
+      "file": "badge-gold.png",
+      "height": 96,
+      "origin": [
+        48.0,
+        48.0
+      ],
+      "width": 96
+    },
+    "WOOD_PARTICLE_1": {
+      "file": "paper-chip-1.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "WOOD_PARTICLE_2": {
+      "file": "paper-chip-2.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "WOOD_PARTICLE_3": {
+      "file": "paper-chip-3.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "YELLOW_FEATHER_1": {
+      "file": "dart-confetti-1.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "YELLOW_FEATHER_2": {
+      "file": "dart-confetti-2.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    },
+    "YELLOW_FEATHER_3": {
+      "file": "dart-confetti-3.png",
+      "height": 72,
+      "origin": [
+        36.0,
+        36.0
+      ],
+      "width": 72
+    }
+  }
+}

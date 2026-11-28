@@ -1,0 +1,8 @@
+{
+  "entries": {
+    "content": "src/entry.ts",
+    "background": "src/background.ts"
+  },
+  "minify": false,
+  "mediaIndex": "media-index.json"
+}
