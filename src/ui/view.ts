@@ -18,11 +18,11 @@ export class View{
     this.host.style.cssText='all:initial;position:fixed;inset:0;z-index:2147483600;pointer-events:none;';this.shadow=this.host.attachShadow({mode:'open'});
     const action=(name:string,label:string)=>'<button data-action="'+name+'" aria-label="'+label+'" title="'+label+'"><span>'+label+'</span></button>';
     this.shadow.innerHTML=`<style>${styles}</style>
-      <div class="land" hidden></div><button class="launcher" aria-label="纸团弹射队" type="button"><img class="logo" data-sprite="MENU_LOGO" alt=""><span>纸团弹射队</span></button><div class="hint"></div>
+      <div class="land" hidden></div><button class="launcher" aria-label="愤怒的小鸟风弹射" type="button"><img class="logo" data-sprite="MENU_LOGO" alt=""><span>愤怒的小鸟风弹射</span></button><div class="hint"></div>
       <div class="score-dock" hidden><div class="score"></div><div class="level-label"></div></div>
       <div class="bird-dock" hidden><div class="birds" aria-label="纸团队列"></div><div class="bird-guide" role="status" aria-live="polite"><strong></strong><small></small></div><button class="ability" data-action="ability" hidden>释放技能 · 空格</button></div>
-      <section class="panel" hidden data-expanded="false" aria-label="纸团弹射队控制栏">
-        <div class="brand"><img data-sprite="MENU_LOGO" alt=""><strong>纸团弹射队</strong></div><div class="modes" hidden></div><div class="levels" aria-label="关卡选择"></div>
+      <section class="panel" hidden data-expanded="false" aria-label="愤怒的小鸟风弹射控制栏">
+        <div class="brand"><img data-sprite="MENU_LOGO" alt=""><strong>愤怒的小鸟风弹射</strong></div><div class="modes" hidden></div><div class="levels" aria-label="关卡选择"></div>
         <p class="status" role="status" aria-live="polite"></p><p class="detail" hidden></p><div class="result" hidden></div><div class="best" hidden></div>
         <button class="advance" data-action="next" hidden><span>下一关</span></button>
         <div class="actions">${action('pause','暂停')}${action('resume','继续')}${action('retry','重试')}<button data-ui="menu" aria-label="菜单" title="菜单" aria-expanded="false"><img class="icon" data-sprite="BUTTON_MENU" alt=""></button><button data-action="mute" aria-label="声音：开" title="关闭全部声音" aria-pressed="true"><img class="icon" data-sprite="BUTTON_SOUNDS_SMALL" alt=""><img class="sound-off" data-sprite="BUTTON_SOUNDS_OFF_SMALL" alt="" hidden></button>${action('exit','退出')}</div>
@@ -116,7 +116,7 @@ export class View{
       Object.assign(surface.style,{left:best.x+'px',top:best.y+'px',right:'auto',bottom:'auto'});occupied.push({...best,width,height});
     }
   }
-  mountCanvas(){this.removeCanvas();const c=document.createElement('canvas');c.setAttribute('aria-label','纸团弹射队游戏画面');this.shadow.insertBefore(c,this.el('.score-dock'));this.canvas=c;return c;}
+  mountCanvas(){this.removeCanvas();const c=document.createElement('canvas');c.setAttribute('aria-label','愤怒的小鸟风弹射游戏画面');this.shadow.insertBefore(c,this.el('.score-dock'));this.canvas=c;return c;}
   removeCanvas(){this.canvas?.remove();this.canvas=null;this.placement=undefined;clearTimeout(this.reactionTimer);this.reactionActive=false;this.cards=[];this.el('.roster').replaceChildren();this.el('.card-reaction').hidden=true;}
   cardReaction(_title:string,remaining:number,total:number,won:boolean){
     clearTimeout(this.reactionTimer);this.reactionActive=true;const box=this.el('.card-reaction');box.dataset.state=won?'won':'hit';
